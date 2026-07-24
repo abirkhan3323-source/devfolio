@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abir Khan — Developer Portfolio</title>
+<meta name="description" content="Full-stack developer portfolio — Electron, Python, WordPress, and creative frontend engineering.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+<canvas id="bg"></canvas>
+
+<nav>
+  <a href="#home" class="logo">AK</a>
+  <div class="nav-links">
+    <a href="#work">Work</a>
+    <a href="#stack">Stack</a>
+    <a href="#stats">Stats</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <button id="themeToggle" aria-label="Toggle theme">🌓</button>
+</nav>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="greeting">👋 Hello, I'm</p>
+      <h1>Abir Khan</h1>
+      <p class="tagline">Full-stack developer building <span class="highlight">desktop apps</span>, <span class="highlight">creative frontends</span>, and <span class="highlight">automation tools</span>.</p>
+      <div class="hero-cta">
+        <a href="#work" class="btn-primary">View Work</a>
+        <a href="https://github.com/abirkhan3323-source" class="btn-secondary" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <h2>📂 Featured Projects</h2>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="card-icon">💖</div>
+        <h3>Abri Desktop</h3>
+        <p>Pink desktop companion with 12 animation states, Pomodoro timer, XP system, and memory storage. Built with Electron + Python daemon.</p>
+        <div class="card-tags"><span>Electron</span><span>Python</span><span>Windows API</span><span>SVG</span></div>
+        <a href="https://github.com/abirkhan3323-source/abri-desktop" class="card-link">View →</a>
+      </article>
+      <article class="project-card">
+        <div class="card-icon">🏭</div>
+        <h3>Jinbao Sheng Commercial</h3>
+        <p>Full WordPress custom theme for a B2B commercial refrigeration manufacturer. 93 products, 4-language system, industrial Tailwind design.</p>
+        <div class="card-tags"><span>WordPress</span><span>PHP</span><span>Tailwind CSS</span><span>Multi-language</span></div>
+        <a href="https://github.com/abirkhan3323-source/jinbao-sheng-commercial" class="card-link">View →</a>
+      </article>
+      <article class="project-card">
+        <div class="card-icon">⚽</div>
+        <h3>Haaland Anime</h3>
+        <p>Animated SVG character with CSS keyframe animations, particle effects, and interactive eye tracking.</p>
+        <div class="card-tags"><span>SVG</span><span>CSS Animations</span><span>HTML5</span></div>
+        <a href="https://github.com/abirkhan3323-source/haaland-anime" class="card-link">View →</a>
+      </article>
+      <article class="project-card">
+        <div class="card-icon">🤖</div>
+        <h3>Ari AI Workspace</h3>
+        <p>Claude Code agent configuration with custom skills, knowledge base, scheduler, and memory system. A personality-driven AI assistant framework.</p>
+        <div class="card-tags"><span>AI Agent</span><span>Claude Code</span><span>Prompt Engineering</span></div>
+        <a href="https://github.com/abirkhan3323-source/cow" class="card-link">View →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="stack" class="section">
+    <h2>🛠️ Tech Stack</h2>
+    <div class="stack-grid">
+      <div class="stack-category">
+        <h3>Languages</h3>
+        <ul>
+          <li>Python <span class="bar" style="width:90%"></span></li>
+          <li>JavaScript <span class="bar" style="width:85%"></span></li>
+          <li>PHP <span class="bar" style="width:75%"></span></li>
+          <li>HTML/CSS <span class="bar" style="width:95%"></span></li>
+        </ul>
+      </div>
+      <div class="stack-category">
+        <h3>Frameworks & Tools</h3>
+        <ul>
+          <li>Electron <span class="bar" style="width:80%"></span></li>
+          <li>WordPress <span class="bar" style="width:85%"></span></li>
+          <li>Tailwind CSS <span class="bar" style="width:80%"></span></li>
+          <li>Windows API <span class="bar" style="width:70%"></span></li>
+          <li>Node.js <span class="bar" style="width:75%"></span></li>
+        </ul>
+      </div>
+      <div class="stack-category">
+        <h3>Specialties</h3>
+        <ul>
+          <li>Desktop App Development</li>
+          <li>Creative Frontend Animation</li>
+          <li>WordPress Theme Development</li>
+          <li>AI Agent Configuration</li>
+          <li>Web Scraping & ETL</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats" class="section">
+    <h2>📊 GitHub Stats</h2>
+    <div class="stats-cards">
+      <div class="stat-card">
+        <span class="stat-number" data-target="10">0</span>
+        <span class="stat-label">Repositories</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="4">0</span>
+        <span class="stat-label">Languages</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="3">0</span>
+        <span class="stat-label">Frameworks</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-number" data-target="2025">0</span>
+        <span class="stat-label">Started Coding</span>
+      </div>
+    </div>
+    <div class="github-calendar" id="githubStats">
+      <p>Full activity at <a href="https://github.com/abirkhan3323-source" target="_blank">github.com/abirkhan3323-source</a></p>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>📬 Contact</h2>
+    <div class="contact-links">
+      <a href="https://github.com/abirkhan3323-source" class="contact-card" target="_blank">
+        <span class="contact-icon">🐙</span>
+        <span>GitHub</span>
+        <small>abirkhan3323-source</small>
+      </a>
+      <a href="mailto:abir@example.com" class="contact-card">
+        <span class="contact-icon">📧</span>
+        <span>Email</span>
+        <small>Get in touch</small>
+      </a>
+      <a href="#" class="contact-card">
+        <span class="contact-icon">💼</span>
+        <span>LinkedIn</span>
+        <small>Connect</small>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Abir Khan — Built with vanilla HTML/CSS/JS</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
